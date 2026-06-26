@@ -1,0 +1,52 @@
+# ========== CLion / JetBrains ==========
+.idea/
+cmake-build-*/
+*.iml
+*.iws
+*.ipr
+
+# ========== Build outputs ==========
+build/
+bin/
+obj/
+out/
+*.o
+*.obj
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# ========== Executable ==========
+myls
+*.out
+
+# ========== CMake ==========
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+CMakeUserPresets.json
+*.cmake
+!CMakeLists.txt
+
+# ========== Compiler / Debug ==========
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+
+# ========== OS metadata ==========
+.DS_Store
+Thumbs.db
+._*
+.gitignore
+.gitattributes
+
+# ========== Editor files ==========
+.vscode/
+*.code-workspace
