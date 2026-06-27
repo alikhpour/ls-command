@@ -11,7 +11,7 @@ int get_terminal_width(void)
         return ws.ws_col;
 
     const char* col = getenv("COLUMNS");
-    if (*col > 0)
+    if (col && *col != '\0')
     {
         char* end;
         const long val = strtol(col, &end, 10);
